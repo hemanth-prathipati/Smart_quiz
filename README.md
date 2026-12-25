@@ -91,7 +91,6 @@ Add your application screenshots here:
 - <img width="1570" height="853" alt="Screenshot 2026-12-25 162006" src="https://github.com/user-attachments/assets/a7132509-304e-4941-bd1a-5981d7ee35bf" />
 
 <img width="1566" height="840" alt="Screenshot 2026-12-25 162030" src="https://github.com/user-attachments/assets/8312fa13-1833-4026-9b18-94059080d427" />
-<img width="1907" height="945" alt="Screenshot 2026-12-25 162250" src="https://github.com/user-attachments/assets/0ac93c40-b4c7-4ba0-8c8f-aae9936d6c4c" />
 <img width="1872" height="910" alt="Screenshot 2026-12-25 162751" src="https://github.com/user-attachments/assets/72e24305-b3f7-4f0b-9a3f-6009546336ca" />
 
 ##  Developer
