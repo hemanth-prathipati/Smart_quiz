@@ -1,19 +1,19 @@
-# 🧠 Smart Quiz App
+#  Smart Quiz App
 
 A modern and interactive quiz application developed using **Flutter and Dart**. Test your programming knowledge with randomized questions, a countdown timer, and score tracking.
 
-## ✨ Features
+##  Features
 
-- 🎯 Programming questions based on Dart and Flutter.
-- 🔀 Randomized questions on every quiz attempt.
-- ⏱️ 20-second countdown timer for each question.
-- 📊 Automatic score calculation.
-- 🏆 High-score tracking using local storage.
-- 🌙 Dark and Light theme support.
-- 🔄 Restart quiz functionality.
-- 📱 Android and iOS support.
+-  Programming questions based on Dart and Flutter.
+-  Randomized questions on every quiz attempt.
+-  20-second countdown timer for each question.
+-  Automatic score calculation.
+-  High-score tracking using local storage.
+-  Dark and Light theme support.
+-  Restart quiz functionality.
+-  Android and iOS support.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Flutter
 - Dart
@@ -21,7 +21,7 @@ A modern and interactive quiz application developed using **Flutter and Dart**. 
 - Shared Preferences
 - Visual Studio Code
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 smart_quiz/
@@ -43,7 +43,7 @@ smart_quiz/
 └── README.md
 ```
 
-## 🚀 Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -74,7 +74,7 @@ flutter run
 - VS Code or Android Studio.
 - Android emulator or connected device.
 
-## 🎮 How to Use
+##  How to Use
 
 1. Launch the Smart Quiz application.
 2. Choose Dark Mode or Light Mode.
@@ -84,7 +84,7 @@ flutter run
 6. View your score and highest score.
 7. Restart the quiz and try again.
 
-## 📸 Screenshots
+## Screenshots
 
 Add your application screenshots here:
 
@@ -94,14 +94,14 @@ Add your application screenshots here:
 <img width="1907" height="945" alt="Screenshot 2026-12-25 162250" src="https://github.com/user-attachments/assets/0ac93c40-b4c7-4ba0-8c8f-aae9936d6c4c" />
 <img width="1872" height="910" alt="Screenshot 2026-12-25 162751" src="https://github.com/user-attachments/assets/72e24305-b3f7-4f0b-9a3f-6009546336ca" />
 
-## 👨‍💻 Developer
+##  Developer
 
 **Hemanth Prathipati**
 
 B.Tech – Computer Science and Engineering  
 
 
-## 🎯 Project Objective
+##  Project Objective
 
 The objective of this project is to develop an interactive mobile quiz application while gaining practical experience in Flutter development, Dart programming, UI design, timers, randomization, and local data storage.
 
