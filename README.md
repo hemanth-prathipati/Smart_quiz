@@ -48,8 +48,7 @@ smart_quiz/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+https://github.com/prathipatihemanth8-netizen/Smart_quiz.git
 
 ### 2. Navigate to the Project Folder
 
