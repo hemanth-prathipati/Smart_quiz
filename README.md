@@ -99,7 +99,7 @@ Add your application screenshots here:
 **Hemanth Prathipati**
 
 B.Tech – Computer Science and Engineering  
-SRM University-AP
+
 
 ## 🎯 Project Objective
 
